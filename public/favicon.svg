@@ -1,0 +1,13 @@
+<svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D8CD4" />
+      <stop offset="55%" stop-color="#07223B" />
+      <stop offset="100%" stop-color="#05070B" />
+    </linearGradient>
+  </defs>
+  <rect width="36" height="36" rx="6" fill="url(#bg)" />
+  <path d="M5 7L17 19L5 31V22.5L11.5 19L5 15.5V7Z" fill="#FFFFFF" />
+  <path d="M18 7H31V13H24.5L18 19.5V7Z" fill="#FFFFFF" />
+  <path d="M23.5 18.5L31 26V31H18L23.5 18.5Z" fill="#7DD3FC" />
+</svg>
